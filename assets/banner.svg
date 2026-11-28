@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#102536"/>
+      <stop offset="100%" stop-color="#176B73"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+
+  <g fill="none" stroke="#8EE8DA" opacity="0.15">
+    <circle cx="1080" cy="40" r="180"/>
+    <circle cx="1080" cy="40" r="220"/>
+    <circle cx="1080" cy="40" r="260"/>
+    <path d="M0 270 H180 L240 210 H380"/>
+    <path d="M850 320 V270 L940 180 H1200"/>
+  </g>
+
+  <rect x="570" y="48" width="60" height="4" rx="2" fill="#8EE8DA"/>
+
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="600" y="115" font-size="48" font-weight="bold" fill="#FFFFFF">
+      SHIGERU RAJAN
+    </text>
+    <text x="600" y="160" font-size="25" fill="#B7F0E9">
+      Independent App Creator | AI-Assisted Developer
+    </text>
+    <text x="600" y="205" font-size="19" fill="#D9E7EF">
+      iOS • Artificial Intelligence • Full-Stack Projects
+    </text>
+    <text x="600" y="250" font-size="17" fill="#B7F0E9">
+      Tokyo, Japan | Building Technology with Purpose
+    </text>
+  </g>
+</svg>

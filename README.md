@@ -134,6 +134,25 @@ foreign residents understand Japanese paperwork.
 - **DMNAR** — Astronomical signal analysis
 - **ALRE** — Statistical modelling and randomness research
 
+## Development Approach
+
+I use AI-assisted development to turn ideas into working applications, while taking responsibility for product decisions, testing, version control and release preparation.
+
+| Project | Problem addressed | Development focus |
+|---|---|---|
+| Kanji Adventure | Making kanji practice engaging for children | Interactive education and iOS delivery |
+| Baagchal | Bringing a traditional Nepali board game to mobile devices | Game rules, computer opponents and offline play |
+| Genba Note | Supporting everyday construction site work | Documentation and productivity workflows |
+| Paperwork Japan | Making Japanese paperwork easier to understand | Document recognition and multilingual assistance |
+
+## Public Project Resources
+
+- [Kanji Adventure — Support](https://github.com/rink088/kanji-adventure-support)
+- [Baagchal — Website repository](https://github.com/rink088/baagchal-website)
+- [Paperwork Japan — Support website repository](https://github.com/rink088/paperwork-japan-website)
+
+Application source code is maintained privately. Public resources are provided for product information and support.
+
 ## Languages
 
 Japanese | English | Nepali

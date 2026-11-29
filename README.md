@@ -54,6 +54,8 @@ Nepalese Tigers and Goats strategy game.
 
 **Platform:** iOS
 
+[Project website repository](https://github.com/rink088/baagchal-website)
+
 ---
 
 ### 🏗️ Genba Note
@@ -79,6 +81,8 @@ foreign residents understand Japanese paperwork.
 - Deadline detection and privacy-focused design
 
 **Platform:** iOS
+
+[Support website repository](https://github.com/rink088/paperwork-japan-website)
 
 ---
 

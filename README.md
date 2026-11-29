@@ -1,167 +1,51 @@
-<p align="center"><img src="assets/banner.svg" alt="Rajan Shigeru - Developer Portfolio" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Rajan Shigeru — Developer Portfolio" width="100%"></p>
 
+# Rajan Shigeru
 
-# Hi, I'm Rajan Shigeru 👋
+**Independent app creator · AI-assisted development · Tokyo, Japan**
 
-### Independent App Creator | AI-Assisted Developer
+I build iOS and web applications for education, construction, and everyday life. My background in construction management and international logistics informs the problems I choose. I use AI during development and take responsibility for product decisions, testing, version control, and release preparation.
 
-📍 Tokyo, Japan
+Open to app development roles in Tokyo and remote opportunities. [Connect on LinkedIn](https://www.linkedin.com/in/rajan-shigeru-b84616184).
 
-Building practical applications, intelligent software
-and digital solutions through AI-assisted development.
+## Featured applications
 
-## About Me
+### Kanji Adventure · Released on iOS
 
-I am an independent application creator with a
-professional background in construction management
-and international logistics.
+I built an iPhone app for practicing the 1,026 kanji taught in Japanese elementary school. Learners can hear readings, trace stroke order, take quizzes, and explore the Magical Kanji Tree. Practice works offline and progress is stored on the device.
 
-I combine real-world experience, creative thinking
-and AI-assisted software development to build
-applications that solve everyday problems.
+[Download on the App Store](https://apps.apple.com/jp/app/kanji-adventure/id6838529859?l=en-US) · [Support](https://github.com/rink088/kanji-adventure-support)
 
-- Mobile and web application development
-- AI-powered applications and automation
-- Backend infrastructure and developer tools
-- Independent scientific and technology research
-- Open to Tokyo-based and remote opportunities
+<p>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/a7/3f/9ba73ffb-047e-91e2-b10c-808e628d1cb8/Kanji-Adventure-Home.jpg/460x1022bb.webp" width="200" alt="Kanji Adventure home screen from the App Store">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/99/e3/9299e39d-f022-4dbe-a5fd-d94a7f8f4358/Kanji-Adventure-Magical-Tree.jpg/460x1022bb.webp" width="200" alt="Kanji Adventure Magical Kanji Tree screen from the App Store">
+</p>
+
+### Baagchal · Unreleased iOS project
+
+A mobile adaptation of Nepal’s traditional tiger-and-goat strategy game. My work includes implementing the rules, a computer opponent, and offline pass-and-play. [Project website repository](https://github.com/rink088/baagchal-website)
+
+### Genba Note · Unreleased project
+
+A construction site assistant shaped by my experience in Japanese construction management. The project focuses on daily site notes, reporting, and AI-assisted documentation.
+
+### Paperwork Japan · Unreleased iOS project
+
+A SwiftUI app to help foreign residents understand Japanese paperwork. I built a prototype with document scanning, text recognition, multilingual explanations, and on-device deadline detection. [Support website repository](https://github.com/rink088/paperwork-japan-website)
 
 ## 日本語プロフィール
 
-東京を拠点に、AIを活用したアプリ開発に取り組んでいます。
-施工管理と国際物流の実務経験を活かし、教育・建設・生活支援など、日常の課題を解決するモバイルアプリやWebアプリを個人で開発しています。
+東京を拠点に、AIを活用してiOSアプリやWebアプリを個人開発しています。施工管理と国際物流の経験を活かし、教育・建設・生活支援の課題に取り組んでいます。漢字学習アプリ「Kanji Adventure」をApp Storeで公開しています。東京でのアプリ開発職やリモート勤務の機会に関心があります。
 
-企画から開発・テスト・公開までの経験を積みながら、ソフトウェア開発の知識と技術を継続的に学んでいます。
-東京でのアプリ開発職およびリモートワークの機会に関心があります。
+## Technologies and tools
 
-## Featured Applications
+- **iOS and web** — Swift, SwiftUI, Xcode, React, TypeScript
+- **Backend and infrastructure** — Python, Node.js, PostgreSQL, Supabase, Docker, Cloudflare
+- **Development workflow** — Git, GitHub, ChatGPT, Codex
 
-### 🎓 Kanji Adventure
+## Other projects
 
-An interactive Japanese learning application designed
-to make Kanji education engaging and enjoyable for children.
+- **Developer tools and applications** — MyBaaS, App Starter Kit, AppBridge AI, IPO Family Nepal, SSW Sathi
+- **Independent research** — Zero-R (adaptive learning), DMNAR (astronomical signals), ALRE (statistical modelling)
 
-- Educational game design
-- Interactive learning experiences
-- iOS application development
-
-**Status:** Released on the App Store
-
-[![App Store](https://img.shields.io/badge/Download_on_the-App_Store-000000?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/jp/app/kanji-adventure/id6838529859?l=en-US)
-
----
-
-### 🐅 Baagchal
-
-A modern digital adaptation of the traditional
-Nepalese Tigers and Goats strategy game.
-
-- Game engine and rule implementation
-- Computer opponent
-- Local multiplayer and offline gameplay
-
-**Platform:** iOS
-
-[Project website repository](https://github.com/rink088/baagchal-website)
-
----
-
-### 🏗️ Genba Note
-
-A digital construction management assistant inspired
-by practical experience in Japanese construction management.
-
-- Construction workflow assistance
-- Site documentation and reporting
-- AI-assisted productivity
-
-**Focus:** Construction technology
-
----
-
-### 📄 Paperwork Japan
-
-An intelligent document assistant designed to help
-foreign residents understand Japanese paperwork.
-
-- Document scanning and text recognition
-- Multilingual document explanations
-- Deadline detection and privacy-focused design
-
-**Platform:** iOS
-
-[Support website repository](https://github.com/rink088/paperwork-japan-website)
-
----
-
-## Technologies and Tools
-
-### Mobile & Web Development
-
-![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-007AFF?style=for-the-badge&logo=swift&logoColor=white)
-![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-### Backend & Infrastructure
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-16875B?style=for-the-badge&logo=supabase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
-### Development & AI Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
-![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-16856B?style=for-the-badge)
-![Codex](https://img.shields.io/badge/Codex-343434?style=for-the-badge)
-
-## Infrastructure & Developer Projects
-
-- **MyBaaS** — Experimental backend-as-a-service platform
-- **App Starter Kit** — Reusable application development modules
-- **AppBridge AI** — Cross-platform application conversion research
-- **IPO Family Nepal** — Family-oriented IPO checking platform
-- **SSW Sathi** — Specified Skilled Worker exam preparation
-
-## Independent Research
-
-- **Zero-R** — Artificial cognition and adaptive learning
-- **DMNAR** — Astronomical signal analysis
-- **ALRE** — Statistical modelling and randomness research
-
-## Development Approach
-
-I use AI-assisted development to turn ideas into working applications, while taking responsibility for product decisions, testing, version control and release preparation.
-
-| Project | Problem addressed | Development focus |
-|---|---|---|
-| Kanji Adventure | Making kanji practice engaging for children | Interactive education and iOS delivery |
-| Baagchal | Bringing a traditional Nepali board game to mobile devices | Game rules, computer opponents and offline play |
-| Genba Note | Supporting everyday construction site work | Documentation and productivity workflows |
-| Paperwork Japan | Making Japanese paperwork easier to understand | Document recognition and multilingual assistance |
-
-## Public Project Resources
-
-- [Kanji Adventure — Support](https://github.com/rink088/kanji-adventure-support)
-- [Baagchal — Website repository](https://github.com/rink088/baagchal-website)
-- [Paperwork Japan — Support website repository](https://github.com/rink088/paperwork-japan-website)
-
-Application source code is maintained privately. Public resources are provided for product information and support.
-
-## Languages
-
-Japanese | English | Nepali
-
-## Connect With Me
-
-[LinkedIn](https://www.linkedin.com/in/rajan-shigeru-b84616184)
-
----
-
-*Learning continuously. Building with purpose.
-Turning ideas into practical technology.*
+**Languages** — Japanese, English, Nepali

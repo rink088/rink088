@@ -1,7 +1,7 @@
-<p align="center"><img src="assets/banner.svg" alt="Shigeru Rajan - Developer Portfolio" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Rajan Shigeru - Developer Portfolio" width="100%"></p>
 
 
-# Hi, I'm Shigeru Rajan 👋
+# Hi, I'm Rajan Shigeru 👋
 
 ### Independent App Creator | AI-Assisted Developer
 

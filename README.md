@@ -26,6 +26,14 @@ applications that solve everyday problems.
 - Independent scientific and technology research
 - Open to Tokyo-based and remote opportunities
 
+## 日本語プロフィール
+
+東京を拠点に、AIを活用したアプリ開発に取り組んでいます。
+施工管理と国際物流の実務経験を活かし、教育・建設・生活支援など、日常の課題を解決するモバイルアプリやWebアプリを個人で開発しています。
+
+企画から開発・テスト・公開までの経験を積みながら、ソフトウェア開発の知識と技術を継続的に学んでいます。
+東京でのアプリ開発職およびリモートワークの機会に関心があります。
+
 ## Featured Applications
 
 ### 🎓 Kanji Adventure

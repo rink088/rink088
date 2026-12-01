@@ -29,7 +29,7 @@ I built Genba Note from my experience in construction management in Japan. Carry
 
 **工事日報・安全点検・KY活動を、現場でそのまま記録。** 前回の日報から現場情報を引き継ぎ、作業内容や人員、進捗を入力。写真付きのA4 PDFをiPhoneから共有できます。日報の下書きやKY活動の記録はオフラインでも使えます。
 
-[Download on the App Store](https://apps.apple.com/jp/app/%E7%8F%BE%E5%A0%B4%E3%83%8E%E3%83%BC%E3%83%88-%E5%B7%A5%E4%BA%8B%E6%97%A5%E5%A0%B1-%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86/id6837056810?l=en-US)
+[Download on the App Store](https://apps.apple.com/jp/app/%E7%8F%BE%E5%A0%B4%E3%83%8E%E3%83%BC%E3%83%88-%E5%B7%A5%E4%BA%8B%E6%97%A5%E5%A0%B1-%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86/id6837056810?l=en-US) · [Launch post (日本語 / English)](https://www.linkedin.com/feed/update/urn:li:activity:7533321600625016832/)
 
 ### Baagchal · Unreleased iOS project
 

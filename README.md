@@ -21,13 +21,15 @@ I built an iPhone app for practicing the 1,026 kanji taught in Japanese elementa
   <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/99/e3/9299e39d-f022-4dbe-a5fd-d94a7f8f4358/Kanji-Adventure-Magical-Tree.jpg/460x1022bb.webp" width="200" alt="Kanji Adventure Magical Kanji Tree screen from the App Store">
 </p>
 
+### 現場ノート｜工事日報・安全管理 (Genba Note) · Released on iOS
+
+I built Genba Note for Japanese construction sites, drawing on my experience in construction management. It helps site teams create daily work reports, export photo reports as PDFs, record safety inspections and KY (hazard prediction) activities, and track tasks by site.
+
+[Download on the App Store](https://apps.apple.com/jp/app/%E7%8F%BE%E5%A0%B4%E3%83%8E%E3%83%BC%E3%83%88-%E5%B7%A5%E4%BA%8B%E6%97%A5%E5%A0%B1-%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86/id6837056810?l=en-US)
+
 ### Baagchal · Unreleased iOS project
 
 A mobile adaptation of Nepal’s traditional tiger-and-goat strategy game. My work includes implementing the rules, a computer opponent, and offline pass-and-play. [Project website repository](https://github.com/rink088/baagchal-website)
-
-### Genba Note · Unreleased project
-
-A construction site assistant shaped by my experience in Japanese construction management. The project focuses on daily site notes, reporting, and AI-assisted documentation.
 
 ### Paperwork Japan · Unreleased iOS project
 
@@ -35,7 +37,7 @@ A SwiftUI app to help foreign residents understand Japanese paperwork. I built a
 
 ## 日本語プロフィール
 
-東京を拠点に、AIを活用してiOSアプリやWebアプリを個人開発しています。施工管理と国際物流の経験を活かし、教育・建設・生活支援の課題に取り組んでいます。漢字学習アプリ「Kanji Adventure」をApp Storeで公開しています。東京でのアプリ開発職やリモート勤務の機会に関心があります。
+東京を拠点に、AIを活用してiOSアプリやWebアプリを個人開発しています。施工管理と国際物流の経験を活かし、教育・建設・生活支援の課題に取り組んでいます。漢字学習アプリ「Kanji Adventure」と施工管理アプリ「現場ノート｜工事日報・安全管理」をApp Storeで公開しています。東京でのアプリ開発職やリモート勤務の機会に関心があります。
 
 ## Technologies and tools
 

@@ -23,7 +23,11 @@ I built an iPhone app for practicing the 1,026 kanji taught in Japanese elementa
 
 ### 現場ノート｜工事日報・安全管理 (Genba Note) · Released on iOS
 
-I built Genba Note for Japanese construction sites, drawing on my experience in construction management. It helps site teams create daily work reports, export photo reports as PDFs, record safety inspections and KY (hazard prediction) activities, and track tasks by site.
+**From the jobsite to a photo PDF, right from your iPhone.**
+
+I built Genba Note from my experience in construction management in Japan. Carry over site details from your last daily report, log today’s crew and progress, and share an A4 PDF with photos. Record safety inspections and KY (hazard prediction) activities, and keep track of tasks by site. You can draft reports and record KY activities offline, with no sign-in required.
+
+**工事日報・安全点検・KY活動を、現場でそのまま記録。** 前回の日報から現場情報を引き継ぎ、作業内容や人員、進捗を入力。写真付きのA4 PDFをiPhoneから共有できます。日報の下書きやKY活動の記録はオフラインでも使えます。
 
 [Download on the App Store](https://apps.apple.com/jp/app/%E7%8F%BE%E5%A0%B4%E3%83%8E%E3%83%BC%E3%83%88-%E5%B7%A5%E4%BA%8B%E6%97%A5%E5%A0%B1-%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86/id6837056810?l=en-US)
 
